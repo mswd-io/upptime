@@ -166,11 +166,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/giantmecha.com.ico",
     "slug": "giantmecha",
     "status": "down",
-    "uptime": "99.54%",
-    "uptimeDay": "99.62%",
-    "uptimeWeek": "99.95%",
-    "uptimeMonth": "74.91%",
-    "uptimeYear": "97.64%",
+    "uptime": "99.53%",
+    "uptimeDay": "91.10%",
+    "uptimeWeek": "98.73%",
+    "uptimeMonth": "74.63%",
+    "uptimeYear": "97.62%",
     "time": 616,
     "timeDay": 0,
     "timeWeek": 480,
@@ -203,7 +203,7 @@
       "2026-11-27": 1440,
       "2026-11-26": 1440,
       "2026-11-25": 1126,
-      "2026-12-10": 5
+      "2026-12-10": 128
     }
   },
   {
@@ -212,11 +212,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/stresspositions.com.ico",
     "slug": "stress-positions",
     "status": "down",
-    "uptime": "99.54%",
-    "uptimeDay": "99.96%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "74.98%",
-    "uptimeYear": "97.66%",
+    "uptime": "99.53%",
+    "uptimeDay": "91.44%",
+    "uptimeWeek": "98.78%",
+    "uptimeMonth": "74.70%",
+    "uptimeYear": "97.64%",
     "time": 1714,
     "timeDay": 0,
     "timeWeek": 1732,
@@ -249,7 +249,7 @@
       "2026-11-27": 1440,
       "2026-11-26": 1440,
       "2026-11-25": 1121,
-      "2026-12-10": 1
+      "2026-12-10": 123
     }
   }
 ]
