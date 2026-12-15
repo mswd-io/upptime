@@ -156,17 +156,17 @@
     "url": "https://giantmecha.com",
     "icon": "https://icons.duckduckgo.com/ip3/giantmecha.com.ico",
     "slug": "giantmecha",
-    "status": "down",
+    "status": "up",
     "uptime": "99.54%",
-    "uptimeDay": "99.63%",
+    "uptimeDay": "99.61%",
     "uptimeWeek": "98.55%",
     "uptimeMonth": "74.99%",
     "uptimeYear": "97.62%",
     "time": 600,
-    "timeDay": 365,
-    "timeWeek": 536,
-    "timeMonth": 468,
-    "timeYear": 613,
+    "timeDay": 358,
+    "timeWeek": 513,
+    "timeMonth": 464,
+    "timeYear": 612,
     "dailyMinutesDown": {
       "2025-12-26": 15,
       "2026-07-25": 38,
@@ -195,7 +195,7 @@
       "2026-11-26": 1440,
       "2026-11-25": 1126,
       "2026-12-10": 141,
-      "2026-12-15": 5
+      "2026-12-15": 6
     }
   },
   {
@@ -203,17 +203,17 @@
     "url": "https://stresspositions.com",
     "icon": "https://icons.duckduckgo.com/ip3/stresspositions.com.ico",
     "slug": "stress-positions",
-    "status": "down",
+    "status": "up",
     "uptime": "99.53%",
-    "uptimeDay": "99.97%",
+    "uptimeDay": "99.94%",
     "uptimeWeek": "98.65%",
     "uptimeMonth": "75.06%",
     "uptimeYear": "97.63%",
     "time": 1656,
-    "timeDay": 2054,
-    "timeWeek": 1763,
-    "timeMonth": 1750,
-    "timeYear": 1732,
+    "timeDay": 1222,
+    "timeWeek": 1592,
+    "timeMonth": 1710,
+    "timeYear": 1729,
     "dailyMinutesDown": {
       "2025-12-26": 14,
       "2026-07-25": 33,
@@ -242,7 +242,7 @@
       "2026-11-26": 1440,
       "2026-11-25": 1121,
       "2026-12-10": 136,
-      "2026-12-15": 0
+      "2026-12-15": 1
     }
   }
 ]
