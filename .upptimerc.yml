@@ -12,11 +12,6 @@ sites:
     headers:
     - "x-mswd-auth: $MSWD_KEY"
     - "Accept: text/html"
-  - name: YourCotton
-    url: https://cottonfabric.com
-    headers:
-    - "x-mswd-auth: $MSWD_KEY"
-    - "Accept: text/html"
   - name: Kalon Studios
     url: https://kalonstudios.com
     headers:
