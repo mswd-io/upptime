@@ -40,12 +40,6 @@ sites:
     location: United States
     headers:
     - "Accept: text/html"
-  - name: Stress Positions
-    url: https://stresspositions.com
-    type: globalping
-    location: United States
-    headers:
-    - "Accept: text/html"
 
 assignees: # Users to assign downtime issues (optional)
   - shamoon
