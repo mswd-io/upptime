@@ -17,6 +17,11 @@ sites:
     headers:
     - "x-mswd-auth: $MSWD_KEY"
     - "Accept: text/html"
+  - name: Kalon Studios EU
+    url: https://kalonstudios.de
+    headers:
+    - "x-mswd-auth: $MSWD_KEY"
+    - "Accept: text/html"
   - name: CoreEM
     url: https://coreem.net
     headers:
