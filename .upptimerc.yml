@@ -34,10 +34,6 @@ sites:
     - "Accept: text/html"
   # - name: BN/SEM
     # url: https://socialem.net
-  - name: Giantmecha
-    url: https://giantmecha.com
-    headers:
-    - "Accept: text/html"
 
 assignees: # Users to assign downtime issues (optional)
   - shamoon
