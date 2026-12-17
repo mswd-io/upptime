@@ -36,8 +36,6 @@ sites:
     # url: https://socialem.net
   - name: Giantmecha
     url: https://giantmecha.com
-    type: globalping
-    location: United States
     headers:
     - "Accept: text/html"
 
