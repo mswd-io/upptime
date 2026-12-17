@@ -133,17 +133,17 @@
     "url": "https://giantmecha.com",
     "icon": "https://icons.duckduckgo.com/ip3/giantmecha.com.ico",
     "slug": "giantmecha",
-    "status": "down",
+    "status": "up",
     "uptime": "99.54%",
-    "uptimeDay": "99.95%",
-    "uptimeWeek": "98.54%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "98.55%",
     "uptimeMonth": "74.99%",
     "uptimeYear": "97.62%",
     "time": 602,
-    "timeDay": 549,
-    "timeWeek": 567,
-    "timeMonth": 494,
-    "timeYear": 612,
+    "timeDay": 621,
+    "timeWeek": 582,
+    "timeMonth": 501,
+    "timeYear": 613,
     "dailyMinutesDown": {
       "2025-12-26": 15,
       "2026-07-25": 38,
@@ -172,8 +172,7 @@
       "2026-11-26": 1440,
       "2026-11-25": 1126,
       "2026-12-10": 141,
-      "2026-12-15": 6,
-      "2026-12-17": 1
+      "2026-12-15": 6
     }
   }
 ]
