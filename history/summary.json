@@ -4,15 +4,15 @@
     "url": "https://yourfleece.com",
     "icon": "https://icons.duckduckgo.com/ip3/yourfleece.com.ico",
     "slug": "your-fleece",
-    "status": "down",
+    "status": "up",
     "uptime": "99.77%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "99.86%",
-    "uptimeMonth": "99.96%",
+    "uptimeDay": "99.67%",
+    "uptimeWeek": "99.81%",
+    "uptimeMonth": "99.95%",
     "uptimeYear": "99.70%",
     "time": 158,
-    "timeDay": 124,
-    "timeWeek": 128,
+    "timeDay": 119,
+    "timeWeek": 127,
     "timeMonth": 137,
     "timeYear": 144,
     "dailyMinutesDown": {
@@ -28,7 +28,7 @@
       "2026-12-16": 2,
       "2026-12-21": 10,
       "2026-12-22": 5,
-      "2026-12-26": 0
+      "2026-12-26": 5
     }
   },
   {
